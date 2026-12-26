@@ -15,4 +15,4 @@ I build digital health products across mobile, web, backend and cloud.
 **Cloud & tooling:** AWS · Terraform · Docker · GitHub Actions
 
 
-[LinkedIn](https://www.linkedin.com/in/sebasti%C3%A1n-labadie-173902181/) · [Email](mailto:sebastianlabadie.contact@gmail.com)
+[Portfolio](https://sebastianlb.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sebasti%C3%A1n-labadie-173902181/) · [Email](mailto:sebastianlabadie.contact@gmail.com)
